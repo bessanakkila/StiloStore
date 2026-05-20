@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>ستيلو</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Cairo Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+                            <!-- announcement-bar-Section-->
+  <section class="announcement-bar">
+
+     <div class="moving-text">
+
+      <span>
+      <i class="fa-solid fa-gift"></i>
+      هدية مجانية للطلبات فوق 99$
+      </span>
+
+      <span>
+      <i class="fa-solid fa-truck-fast"></i>
+      شحن مجاني لفترة محدودة
+      </span>
+
+      <span>
+      <i class="fa-solid fa-tag"></i>
+      خصم 10% على أول طلب 
+      </span>
+
+      <span>
+      <i class="fa-solid fa-gem"></i>
+      إكسسوارات فاخرة بتصاميم راقية
+      </span>
+
+     </div>
+  </section>
+                                    <!--Header-->
+
+<header class="navbar navbar-expand-lg navbar-dark main-header sticky-top">
+  <div class="container header-container">
+
+    <a class="navbar-brand logo" href="#">ستيلو</a>
+
+   
+    <div class="d-flex align-items-center order-lg-3">
+      <div class="header-icons-group">
+        <a href="#" class="header-icon d-none d-md-inline-block">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+        <a href="#" class="header-icon">
+          <i class="fa-regular fa-user"></i>
+        </a>
+        <a href="#" class="header-icon cart-btn">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count">3</span>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button class="navbar-toggler menu-toggle-btn ms-2"
+              type="button"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#mobileSidebar">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+
+   
+    <div class="collapse navbar-collapse justify-content-center order-lg-2">
+      <ul class="navbar-nav main-nav">
+        <li class="nav-item"><a class="nav-link" href="#">المنتجات</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">حكايتنا</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">آراء العملاء</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">تواصل معنا</a></li>
+      </ul>
+    </div>
+
+  </div>
+</header>
+
+                                   <!-- Mobile Sidebar  -->
+<div class="offcanvas offcanvas-end mobile-sidebar" tabindex="-1" id="mobileSidebar">
+
+ <div class="offcanvas-header">
+  <h4 class="title-header">أهلاً بكم في متجركم المفضل ستيلو</h4>
+  <h5 class="offcanvas-title">القائمة</h5>
+  <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+</div>
+
+
+  <div class="offcanvas-body">
+    <nav class="mobile-nav-list">
+      <a href="#" class="m-nav-item active">
+        <i class="fa-solid fa-box-open"></i>
+        المنتجات
+      </a>
+      <a href="#" class="m-nav-item">
+        <i class="fa-solid fa-heart"></i>
+        حكايتنا
+      </a>
+      <a href="#" class="m-nav-item">
+        <i class="fa-solid fa-star"></i>
+        آراء العملاء
+      </a>
+      <a href="#" class="m-nav-item">
+        <i class="fa-solid fa-envelope"></i>
+        تواصل معنا
+      </a>
+    </nav>
+  </div>
+
+</div>
+                                   <!--Hero-Section-->
+<section class="hero-section">
+    <div class="hero-overlay"></div>
+    
+    <div class="container h-100 position-relative">
+        <div class="row h-100 align-items-center justify-content-center">
+            <div class="col-lg-9  text-center">
+                <div class="hero-content">
+                    <span class="hero-subtitle">تشكيلة ملابس 2026</span>
+                    <h1 class="hero-title">مرحباً بكم في <span class="brand-title">ستيلو</span></h1>
+                    <p class="hero-description">أرقى الملابس النسائية والرجالية بتصاميم عصرية تجمع بين الفخامة والراحة.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="#shop" class="btn-main">تسوق الآن</a>
+                        <a href="#new" class="btn-outline">اكتشف المزيد</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-down">
+        <span></span>
+    </div>
+</section>
+                                    <!--Prodect-section-->
+
+<section class="prodect-category-section py-5">
+  <div class="container">
+    
+    <div class="section-header mb-5 text-center">
+      <h2 class="main-title">تصنيفات <span>المنتجات</span></h2>
+      <p class="sub-title">تصفح تشكيلتنا الواسعة من أرقى الموديلات الرجالية والنسائية</p>
+    </div>
+
+    <div id="categorySlider" class="carousel slide custom-slider" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <div class="category-grid">
+            
+            <a href="#" class="cat-item">
+              <div class="cat-image-wrapper">
+                <img src="img/prodect0.png" alt="بدل رجالي">
+              </div>
+              <span class="cat-name">بدل رجالي</span>
+            </a>
+
+            <a href="#" class="cat-item">
+              <div class="cat-image-wrapper">
+                <img src="img/prodect8.png" alt="بلايز رجالي">
+              </div>
+              <span class="cat-name">بلايز رجالي</span>
+            </a>
+
+            <a href="#" class="cat-item">
+              <div class="cat-image-wrapper">
+                <img src="img/prodect15.png" alt="جكيتات رجالي">
+              </div>
+              <span class="cat-name">جكيتات رجالي</span>
+            </a>
+
+            <a href="#" class="cat-item">
+              <div class="cat-image-wrapper">
+                <img src="img/pridect2.png" alt="بلاطين رجالي">
+              </div>
+              <span class="cat-name">بلاطين رجالي</span>
+            </a>
+
+            <a href="#" class="cat-item">
+              <div class="cat-image-wrapper">
+                <img src="img/prodect18.png" alt="قمصان رجالي">
+              </div>
+              <span class="cat-name">قمصان رجالي</span>
+            </a>
+
+            <a href="#" class="cat-item">
+              <div class="cat-image-wrapper">
+                <img src="img/prodect16 (1).png" alt="بلايز رجالي">
+              </div>
+              <span class="cat-name">بلايز رجالي</span>
+            </a>
+            
+
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="category-grid">
+            
+            <a href="#" class="cat-item">
+              <div class="cat-image-wrapper">
+                <img src="img/prodect5.png" alt="أحذية">
+              </div>
+              <span class="cat-name">أحذية رجالي</span>
+            </a>
+
+            <a href="#" class="cat-item">
+              <div class="cat-image-wrapper">
+                <img src="img/prodect4.png" alt="ساعات">
+              </div>
+              <span class="cat-name">ساعات رجالي</span>
+            </a>
+
+            <a href="#" class="cat-item">
+              <div class="cat-image-wrapper">
+                <img src="img/prodect3.png" alt="طواقي">
+              </div>
+              <span class="cat-name">طواقي رجالي</span>
+            </a>
+
+            <a href="#" class="cat-item">
+              <div class="cat-image-wrapper">
+                <img src="img/prodect1.png" alt="نظارات">
+              </div>
+              <span class="cat-name">نظارات رجالي</span>
+            </a>
+
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="category-grid">
+            
+            <a href="#" class="cat-item circle-style">
+              <div class="cat-image-wrapper">
+                <img src="img/p1.png" alt="بجامات">
+              </div>
+              <span class="cat-name">بجامات حريمي</span>
+            </a>
+
+            <a href="#" class="cat-item circle-style">
+              <div class="cat-image-wrapper">
+                <img src="img/p2.png" alt="فساتين">
+              </div>
+              <span class="cat-name">فساتين حريمي</span>
+            </a>
+
+            <a href="#" class="cat-item circle-style">
+              <div class="cat-image-wrapper">
+                <img src="img/p3.png" alt="بلايز">
+              </div>
+              <span class="cat-name">بلايز حريمي</span>
+            </a>
+
+            <a href="#" class="cat-item circle-style">
+              <div class="cat-image-wrapper">
+                <img src="img/p4.png" alt="بلاطين">
+              </div>
+              <span class="cat-name">بلاطين حريمي</span>
+            </a>
+
+            <a href="#" class="cat-item circle-style">
+              <div class="cat-image-wrapper">
+                <img src="img/p5.png" alt="سويترات">
+              </div>
+              <span class="cat-name">سويترات حريمي</span>
+            </a>
+
+            <a href="#" class="cat-item circle-style">
+              <div class="cat-image-wrapper">
+                <img src="img/p6.png" alt="جكيتات">
+              </div>
+              <span class="cat-name">جكيتات حريمي</span>
+            </a>
+    
+
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="category-grid">
+           <a href="#" class="cat-item circle-style">
+              <div class="cat-image-wrapper">
+                <img src="img/p7.png" alt="جكيتات">
+              </div>
+              <span class="cat-name">هديات حريمي</span>
+            </a>
+            <a href="#" class="cat-item circle-style">
+              <div class="cat-image-wrapper">
+                <img src="img/p8.png" alt="جلبابات">
+              </div>
+              <span class="cat-name">جلبابات حريمي</span>
+            </a>
+             <a href="#" class="cat-item circle-style">
+              <div class="cat-image-wrapper">
+                <img src="img/p9.png" alt="كنادر">
+              </div>
+              <span class="cat-name">كنادر حريمي</span>
+            </a>
+              <a href="#" class="cat-item circle-style">
+              <div class="cat-image-wrapper">
+                <img src="img/p10.png" alt="بوات">
+              </div>
+              <span class="cat-name">بوات حريمي</span>
+            </a>
+              <a href="#" class="cat-item circle-style">
+              <div class="cat-image-wrapper">
+                <img src="img/p11.png" alt="شناتي">
+              </div>
+              <span class="cat-name">شناتي حريمي</span>
+            </a>
+             <a href="#" class="cat-item circle-style">
+              <div class="cat-image-wrapper">
+                <img src="img/p12.png" alt="شالات">
+              </div>
+              <span class="cat-name">شالات حريمي</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="slider-nav">
+        <button class="nav-btn prev" type="button" data-bs-target="#categorySlider" data-bs-slide="prev">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+        <button class="nav-btn next" type="button" data-bs-target="#categorySlider" data-bs-slide="next">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+                                   <!--About-section-->
+<section class="story-section">
+  <div class="story-container">
+    <div class="story-header">
+      <span class="story-badge">قصتنا</span>
+      <h2 class="story-title">من فكرة بسيطة… إلى أسلوب يُحكى عنه</h2>
+      <h3 class="story-subtitle">هنا بدأت حكاية <span>ستيلو</span></h3>
+    </div>
+
+    <div class="story-body">
+      <p class="story-text">
+        لم يكن ستيلو مجرد متجر ملابس، بل كان إجابة على سؤال راودنا طويلًا: 
+        <strong>لماذا نختار بين الراحة والأناقة؟</strong> ولماذا لا نجمعهما معًا؟
+      </p>
+
+      <p class="story-text">
+        بدأنا رحلتنا لنقدّم ملابس نسائية ورجالية تعكس شخصيتك، وتواكب يومك، 
+        بتصاميم عصرية، خامات مختارة بعناية، وتفاصيل تمنحك الثقة في كل مرة ترتديها.
+      </p>
+
+      <p class="story-text highlighted">
+        في ستيلو، كل قطعة تحمل قصة، قصة ذوق وجودة واهتمام بالتفاصيل. 
+        واليوم نكبر معكم، ومع كل مجموعة جديدة… تتوسع حكايتنا.
+      </p>
+    </div>
+
+    <div class="story-footer">
+      <a href="#" class="story-btn">
+        اكتشفي الحكاية كاملة
+        <i class="fa-solid fa-arrow-left-long"></i>
+      </a>
+    </div>
+  </div>
+</section>
+<!--best seller-->
+
+<section class="best-sellers">
+  <div class="container">
+    
+    <div class="main-tabs">
+      <button class="tab-btn active">المنتجات الأكثر مبيعاً</button>
+      <button class="tab-btn">المنتجات المميزة</button>
+      <button class="tab-btn">منتجات العروض</button>
+    </div>
+
+    <div class="section-text text-center mt-4">
+      <p class="section-subtitle">أفضل القطع الرجالية والنسائية المختارة بعناية من ستيلو</p>
+    </div>
+
+    <div class="filter-wrapper">
+      <div class="filters">
+        <button class="filter-btn active">الكل</button>
+        <button class="filter-btn">رجالي</button>
+        <button class="filter-btn">نسائي</button>
+      </div>
+    </div>
+
+    <div class="products-grid">
+
+      <div class="product-card">
+        <div class="image-box">
+          <span class="badge sale-badge">الأكثر مبيعاً</span>
+          <img src="img/best1.png" alt="بدلة رسمية كلاسيك">
+          <div class="overlay-actions">
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="category">رجالي</p>
+          <h3>بدلة رسمية كلاسيك</h3>
+          <div class="price-row">
+            <span class="price">$120</span>
+            <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="image-box">
+          <span class="badge sale-badge">الأكثر مبيعاً</span>
+          <img src="img/best2.png" alt="بجامة ستان">
+          <div class="overlay-actions">
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="category">نسائي</p>
+          <h3>بجامة ستان ناعمة</h3>
+          <div class="price-row">
+            <span class="price">$30</span>
+            <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="image-box">
+          <span class="badge sale-badge">الأكثر مبيعاً</span>
+          <img src="img/best3.png" alt="فستان أنيق">
+          <div class="overlay-actions">
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="category">نسائي</p>
+          <h3>فستان أنيق عصري</h3>
+          <div class="price-row">
+            <span class="price">$95</span>
+            <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="image-box">
+          <span class="badge sale-badge">الأكثر مبيعاً</span>
+          <img src="img/best4.png" alt="جاكيت رجالي">
+          <div class="overlay-actions">
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="category">رجالي</p>
+          <h3>جاكيت رجالي فخم</h3>
+          <div class="price-row">
+            <span class="price">$100</span>
+            <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="image-box">
+          <span class="badge sale-badge">الأكثر مبيعاً</span>
+          <img src="img/p11.png" alt="شنتة كريستال">
+          <div class="overlay-actions">
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="category">نسائي</p>
+          <h3>شنتة كريستال للسهرات</h3>
+          <div class="price-row">
+            <span class="price">$80</span>
+            <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="image-box">
+          <span class="badge sale-badge">الأكثر مبيعاً</span>
+          <img src="img/best5.png" alt="بلوزة أنيقة">
+          <div class="overlay-actions">
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="category">نسائي</p>
+          <h3>بلوزة أنيقة عصرية</h3>
+          <div class="price-row">
+            <span class="price">$50</span>
+            <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="image-box">
+          <span class="badge sale-badge">الأكثر مبيعاً</span>
+          <img src="img/best7.png" alt="ساعة رجالية">
+          <div class="overlay-actions">
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="category">رجالي</p>
+          <h3>ساعة رجالية فخمة</h3>
+          <div class="price-row">
+            <span class="price">$70</span>
+            <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="image-box">
+          <span class="badge sale-badge">الأكثر مبيعاً</span>
+          <img src="img/best8.png" alt="قميص رجالي">
+          <div class="overlay-actions">
+            <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="category">رجالي</p>
+          <h3>قميص رجالي مريح</h3>
+          <div class="price-row">
+            <span class="price">$40</span>
+            <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> أضف للسلة</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!--q-->
+<section class="faq-section">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <h2 class="faq-title">كل ما تحتاجين معرفته عن <span>ستيلو</span></h2>
+      <p class="faq-subtitle">إليكِ إجابات لأكثر الأسئلة تكراراً لتجربة تسوق مريحة</p>
+    </div>
+
+    <div class="faq-container">
+      <details class="faq-item">
+        <summary>
+          <span><i class="fa-solid fa-shirt"></i> هل تتغير ألوان الملابس مع الغسيل؟</span>
+          <i class="fa-solid fa-chevron-down arrow-icon"></i>
+        </summary>
+        <div class="faq-content">
+          <p>نستخدم في ستيلو أقمشة عالية الجودة ومعالجة ضد بهتان الألوان، ومع الالتزام بتعليمات الغسيل المرفقة بكل قطعة تبقى الألوان زاهية وثابتة لفترة طويلة جداً.</p>
+        </div>
+      </details>
+
+    
+
+      <details class="faq-item">
+        <summary>
+          <span><i class="fa-solid fa-truck-fast"></i> كم يستغرق وقت التوصيل؟</span>
+          <i class="fa-solid fa-chevron-down arrow-icon"></i>
+        </summary>
+        <div class="faq-content">
+          <p>التوصيل سريع جداً! يستغرق من 2 إلى 5 أيام عمل فقط حسب موقعك الجغرافي، وسنقوم بتزويدك برابط لتتبع شحنتك لحظة بلحظة.</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span><i class="fa-solid fa-rotate-left"></i> هل يمكنني الاستبدال أو الاسترجاع؟</span>
+          <i class="fa-solid fa-chevron-down arrow-icon"></i>
+        </summary>
+        <div class="faq-content">
+          <p>نعم، نتيح لكِ خيار الاستبدال أو الاسترجاع بكل سلاسة خلال 7 أيام من تاريخ الاستلام، بشرط أن يكون المنتج بحالته الأصلية وبتغليفه الخاص.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+<!--testimonials-->
+<section class="testimonials">
+  <div class="container">
+    <h2 class="section-title">قالوا عن <span>ستيلو</span></h2>
+    <p class="section-subtitle">فخورون بثقة آلاف العملاء حول العالم</p>
+
+    <input type="radio" name="slider" id="s1" checked>
+    <input type="radio" name="slider" id="s2">
+    <input type="radio" name="slider" id="s3">
+    <input type="radio" name="slider" id="s4">
+    <input type="radio" name="slider" id="s5">
+
+    <div class="slider-wrapper">
+      <div class="cards-container">
+
+        <div class="testi-card">
+          <div class="card-inner">
+            <i class="fa-solid fa-quote-right quote-icon"></i>
+            <p class="text">حببيييت تموتتتت مره مره بصدفة طحت على الحساب وكنت متردده بس لما جاني واااو من الاخر مره وان شاء اله بطلب مرة تانية </p>
+            <div class="user-info">
+              <div class="avatar">
+                <img src="./img/person1.png" alt="راما">
+              </div>
+              <div class="details">
+                <h4>راما الحلو</h4>
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="card-inner">
+            <i class="fa-solid fa-quote-right quote-icon"></i>
+            <p class="text">شكرا كتير على هيك خامات وجودة كتير رائعة، التوصيل كان أسرع مما توقعت!</p>
+            <div class="user-info">
+              <div class="avatar"><img src="./img/person4.png"></div>
+              <div class="details">
+                <h4>محمد أحمد</h4>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="card-inner">
+            <i class="fa-solid fa-quote-right quote-icon"></i>
+            <p class="text">كتير عجبتني جودة الملابس، الخامات بتجنن والتعامل راقي جداً.. موفقين يارب.</p>
+            <div class="user-info">
+              <div class="avatar"><img src="./img/person2.png"></div>
+              <div class="details">
+                <h4>سها ابو موسى</h4>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+          <div class="testi-card">
+          <div class="card-inner">
+            <i class="fa-solid fa-quote-right quote-icon"></i>
+            <p class="text">جميل</p>
+            <div class="user-info">
+              <div class="avatar"><img src="./img/person3.png"></div>
+              <div class="details">
+                <h4>جمانة ابو موسى</h4>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+           <div class="testi-card">
+          <div class="card-inner">
+            <i class="fa-solid fa-quote-right quote-icon"></i>
+            <p class="text">جميل</p>
+            <div class="user-info">
+              <div class="avatar"><img src="./img/person5.png"></div>
+              <div class="details">
+                <h4>  رائد العثماني</h4>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        </div>
+    </div>
+
+    <div class="slider-dots">
+      <label for="s1"></label>
+      <label for="s2"></label>
+      <label for="s3"></label>
+      <label for="s4"></label>
+      <label for="s5"></label>
+    </div>
+  </div>
+</section>
+<!--contact-->
+<section class="contact-section">
+  <div class="container">
+    <div class="section-header text-center mb-5">
+      <h2 class="contact-title">تواصل <span>معنا</span></h2>
+      <p class="contact-subtitle">يسعدنا دائماً سماع آرائكم والإجابة على استفساراتكم</p>
+    </div>
+
+    <div class="contact-wrapper">
+      
+      <div class="contact-info">
+        <div class="info-content">
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="info-text">
+              <h4>موقعنا</h4>
+              <p>فلسطين غزة شارع عمر المختار</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="info-text">
+              <h4>اتصل بنا</h4>
+              <p dir="ltr">+970 510 423 850</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="info-text">
+              <h4>البريد الإلكتروني</h4>
+              <p> Stilo123t@gmail.com</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links-contact">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" aria-label="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <form action="#">
+          <div class="row-inputs">
+            <div class="input-group-custom">
+              <input type="text" placeholder="الاسم الكامل" required>
+            </div>
+            <div class="input-group-custom">
+              <input type="email" placeholder="البريد الإلكتروني" required>
+            </div>
+          </div>
+          <div class="input-group-custom">
+            <input type="text" placeholder="عنوان الرسالة">
+          </div>
+          <div class="input-group-custom">
+            <textarea placeholder="اكتب رسالتك هنا..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">
+            <span>إرسال الرسالة</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--Footer-->
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-col brand-col">
+      <h2 class="logo-footer">ستيلو</h2>
+      <p class="desc">
+        ستيلو هو وجهتكم الأولى للأزياء الراقية، حيث نجمع بين جودة الخامات وفخامة التصميم لنمنحكم إطلالة تليق بتفردكم.
+      </p>
+      <div class="footer-social">
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>روابط سريعة</h3>
+      <ul class="footer-links">
+        <li><a href="#">الرئيسية</a></li>
+        <li><a href="#"> المنتجات</a></li>
+        <li><a href="#"> حكايتنا</a></li>
+        <li><a href="#">اراء العملاء </a></li>
+        <li><a href="#">تواصل معنا</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>خدمة العملاء</h3>
+      <ul class="footer-links">
+        <li><a href="#">الأسئلة الشائعة</a></li>
+        <li><a href="#">سياسة الاسترجاع</a></li>
+        <li><a href="#">تتبع طلبك</a></li>
+        <li><a href="#">سياسة الخصوصية</a></li>
+        <li><a href="#">الشروط والأحكام</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col contact-col">
+      <h3>ابقي على تواصل</h3>
+      <p><i class="fa-solid fa-location-dot"></i> فلسطين</p>
+      <p><i class="fa-solid fa-envelope"></i>  Stilo123t@gmail.com</p>
+      <p dir="ltr"><i class="fa-solid fa-phone"></i> +970 510 423 850</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap gap-3">
+      <p>© 2026 ستيلو – جميع الحقوق محفوظة</p>
+      <div class="payment-methods">
+        <i class="fa-brands fa-cc-visa"></i>
+        <i class="fa-brands fa-cc-mastercard"></i>
+        <i class="fa-brands fa-cc-apple-pay"></i>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
